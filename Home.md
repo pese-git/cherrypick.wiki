@@ -2,8 +2,8 @@
 
 Experimental development of DI in the Dart language
 
-- [New Api ENG](/doc/quick_start_en.md)
-- [New Api RU](/doc/quick_start_ru.md)
+- [New Api ENG](/wiki/Quick-Start-Eng)
+- [New Api RU](/wiki/Quick-Start-Rus)
 
 
 ### Features
